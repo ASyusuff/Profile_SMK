@@ -1,0 +1,729 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+:root {
+    --primary-color: #4a0e78;
+    --secondary-color: #0c2461;
+    --text-color: #ffffff;
+    --background-color: #f0f0f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: (--text-color);
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+
+}
+
+.container-nav {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logos {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 20px;
+}
+
+.nav-menu a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-menu a:hover {
+    color: #a29bfe;
+}
+
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+main {
+    padding-top: 80px;
+}
+
+section {
+    margin-bottom: 60px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px; /* Tambahkan gap untuk memberikan ruang antara elemen */
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 300px;
+    max-width: 100%; /* Tambahkan max-width untuk membatasi lebar pada layar besar */
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-left: auto; /* Ubah margin-left menjadi auto */
+    margin-right: auto; /* Tambahkan margin-right auto */
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.hal-yang-dipelajari {
+    margin-top: 2rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    
+}
+
+.hobby-container,
+.ai-interests,
+.certificate-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.scroll-container {
+    width: 100%;
+    padding-top: 15px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.scroll-content {
+    display: flex;
+    animation: scroll 30s linear infinite;
+}
+
+.logo-item {
+    flex: 0 0 auto;
+    width: 150px;
+    margin: 0 20px;
+    text-align: center;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    color: #ffffff;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.logo:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.logo-name {
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-150px * 6 - 40px * 6));
+    }
+}
+
+.hobby-card,
+.ai-card,
+.certificate-card {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.hobby-card:hover,
+.ai-card:hover,
+.certificate-card:hover {
+    transform: translateY(-5px);
+}
+
+.hobby-card h3,
+.ai-card h3,
+.certificate-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.hobby-card p,
+.ai-card p,
+.certificate-card p {
+    font-size: 0.9rem;
+}
+
+.certificate-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.certificate-image {
+    width: 300px;
+}
+
+.daily-routine p {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.social-links ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.social-links li {
+    margin: 0 10px;
+}
+
+.social-links a {
+    color: var(--text-color);
+    font-size: 1.5rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #a29bfe;
+    transform: translateY(-3px) scale(1.1);
+}
+
+@media screen and (max-width: 1024px) {
+    .hero {
+        flex-direction: column-reverse; /* Ubah menjadi column-reverse */
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%; /* Pastikan konten mengambil lebar penuh */
+    }
+
+    .profile-image {
+        margin: 0 auto 20px; /* Ubah margin */
+        max-width: 100%; /* Pastikan gambar tidak melebihi lebar kontainer */
+        height: auto; /* Biarkan tinggi menyesuaikan untuk menjaga aspek rasio */
+    }
+
+    .skills-container {
+        max-width: 100%; /* Pastikan container skill tidak melebihi lebar */
+        overflow-x: hidden; /* Sembunyikan overflow horizontal */
+    }
+
+    .skills-slider {
+        justify-content: flex-start; /* Mulai dari kiri */
+        animation: slideSkills 20s linear infinite; /* Tambahkan animasi */
+    }
+
+    @keyframes slideSkills {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero-content {
+        padding: 0 20px; /* Tambahkan padding di sisi kiri dan kanan */
+    }
+
+    .profile-image {
+        width: 250px; /* Kurangi ukuran gambar profil */
+        height: 250px;
+    }
+
+    .skills-container {
+        padding: 10px 0; /* Kurangi padding vertikal */
+    }
+
+    .skill-item {
+        width: 80px; /* Kurangi lebar item skill */
+        margin-right: 15px; /* Kurangi margin kanan */
+    }
+
+    .skill-logo {
+        width: 60px; /* Kurangi ukuran logo skill */
+        height: 60px;
+        font-size: 2rem; /* Kurangi ukuran font ikon */
+    }
+
+    /* Mengubah grid menjadi 1 kolom pada layar kecil */
+    .hobby-container,
+    .ai-interests,
+    .certificate-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 200px;
+    }
+
+    .typing-text {
+        font-size: 1.2rem; /* Kurangi ukuran font teks typing */
+    }
+
+    .skill-item {
+        width: 70px; /* Kurangi lagi lebar item skill */
+        margin-right: 10px; /* Kurangi lagi margin kanan */
+    }
+
+    .skill-logo {
+        width: 50px; /* Kurangi lagi ukuran logo skill */
+        height: 50px;
+        font-size: 1.5rem; /* Kurangi lagi ukuran font ikon */
+    }
+}
+
+.typing-text {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.typed-text {
+    font-weight: bold;
+    color: #a29bfe;
+}
+
+.cursor {
+    display: inline-block;
+    width: 3px;
+    background-color: #ccc;
+    margin-left: 0.1rem;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0% {
+        background-color: #ccc;
+    }
+    49% {
+        background-color: #ccc;
+    }
+    50% {
+        background-color: transparent;
+    }
+    99% {
+        background-color: transparent;
+    }
+    100% {
+        background-color: #ccc;
+    }
+}
+
+.ai-interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.ai-card {
+    flex: 1;
+    min-width: 250px;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.ai-card:hover {
+    transform: translateY(-5px);
+}
+
+.ai-card i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #a29bfe;
+}
+
+.ai-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.ai-card p {
+    font-size: 0.9rem;
+}
+
+@media screen and (max-width: 768px) {
+    .ai-interests {
+        flex-direction: column;
+    }
+}
+
+.certificate-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.certificate-card {
+    width: 350px;
+    text-align: center;
+    background-color: #a29bfe;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.enlarged-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.enlarged-image:hover {
+    transform: scale(1.15);
+}
+
+@media screen and (max-width: 768px) {
+    .certificate-card {
+        max-width: calc(50% - 10px);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .certificate-card {
+        max-width: 100%;
+    }
+}
+
+.skills-container {
+    overflow: hidden;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.skills-slider {
+    display: flex;
+    width: fit-content;
+}
+
+.skill-item {
+    flex: 0 0 auto;
+    text-align: center;
+    width: 100px;
+    margin-right: 20px;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.skill-logo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-logo:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.skill-logo i {
+    color: #ffffff;
+}
+
+/* Gaya untuk ikon spesifik */
+.fa-html5 { color: #e34c26; }
+.fa-css3-alt { color: #264de4; }
+.fa-js-square { color: #f0db4f; }
+.fa-python { color: #3776ab; }
+.fa-linux { color: #333333; }
+.fa-network-wired { color: #00979d; }
+
+/* Tambahkan pseudo-element untuk efek loop yang mulus */
+.scroll-content::before,
+.scroll-content::after {
+    content: "";
+    display: block;
+}
+
+.scroll-content::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 100%;
+    height: 100%;
+}
+
+/* Media query untuk responsivitas */
+@media screen and (max-width: 768px) {
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    .logo-name {
+        font-size: 0.8rem;
+    }
+}
+
+.biodata {
+    padding: 20px;
+}
+
+.slide {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    background-color: #4a0e78;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buttons button:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+
+
+.container {
+width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.slider {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+}
+.slide {
+    flex: 0 0 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: white;
+}
+.buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+button {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #0c2461;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 0 10px;
+}
+button:hover {
+    background-color: #0c2461;
+}
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .bio-text h2 {
+        font-size: 1.6rem;
+    }
+
+    .bio-text p {
+        font-size: 1rem;
+    }
+
+    .bio-image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .buttons button {
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slide {
+        flex-direction: column;
+    }
+
+    .bio-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .bio-text {
+        margin-top: 10px;
+    }
+
+    .bio-text h2 {
+        font-size: 1.4rem;
+    }
+
+    .bio-text p {
+        font-size: 0.9rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .buttons button {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+.container-bahasa{
+    width: auto;
+    height: 100vh;
+    display: flexbox;
+}
+
+
